@@ -1,6 +1,11 @@
-venv
-env
-*/*.pyc
-*/__pycache__/*
-__pycache__/*.pyc
+# Virtual environments
+venv/
+env/
+
+# Python cache files
+__pycache__/
 *.pyc
+
+# Logs
+Logs/
+*.log

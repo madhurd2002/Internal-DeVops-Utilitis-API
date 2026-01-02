@@ -1,5 +1,5 @@
 from fastapi import FastAPI #importing FastAPI class
-from routers import metrics,aws
+from routers import metrics,aws,log
 
 app = FastAPI(
     title='Internal Devops utilities API',
@@ -18,3 +18,4 @@ def hello():
 
 app.include_router(metrics.router)
 app.include_router(aws.router, prefix='/aws')
+app.include_router(log.router, prefix='/logs')
